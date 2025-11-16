@@ -243,8 +243,8 @@ Make sure to update your production `.env` file:
 ### Authentication Routes (`/api/auth`)
 
 - `POST /api/auth/signup` - Create a new user account
-- `POST /api/auth/login` - Login user
-- `POST /api/auth/logout` - Logout user
+- `POST /api/auth/login` - Login with email and password
+- `POST /api/auth/logout` - Logout current user
 - `PUT /api/auth/update-profile` - Update user profile (requires authentication)
 - `GET /api/auth/check` - Check authentication status (requires authentication)
 
